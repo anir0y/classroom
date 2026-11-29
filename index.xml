@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:41:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:33:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe ToolsRus: Tomcat Manager Upload to Root</title>
+      <link>https://classroom.anir0y.in/post/thm-room-toolsrus/</link>
+      <pubDate>Sun, 29 Nov 2026 22:33:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-toolsrus/</guid>
+      <description>TryHackMe ToolsRus walkthrough: dirbuster and nmap enumeration, a Hydra basic-auth crack, then a Tomcat manager WAR upload for a root shell and the flag.</description>
+    </item>
     <item>
       <title>TryHackMe Grep: A Decoy API Key, Upload RCE and a Leaked Password</title>
       <link>https://classroom.anir0y.in/post/thm-room-grep/</link>
