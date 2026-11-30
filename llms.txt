@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Fowsniff CTF: leaked hashes to a root MOTD shell](https://classroom.anir0y.in/post/thm-room-ctf/): TryHackMe Fowsniff CTF walkthrough: crack the leaked MD5 dump, brute POP3 with Hydra, loot a temp SSH password, and abuse a group-writable MOTD script to get root.
 - [TryHackMe ToolsRus: Tomcat Manager Upload to Root](https://classroom.anir0y.in/post/thm-room-toolsrus/): TryHackMe ToolsRus walkthrough: dirbuster and nmap enumeration, a Hydra basic-auth crack, then a Tomcat manager WAR upload for a root shell and the flag.
 - [TryHackMe Grep: A Decoy API Key, Upload RCE and a Leaked Password](https://classroom.anir0y.in/post/thm-room-grep/): TryHackMe Grep walkthrough: a decoy API key in client JS, PNG magic byte upload RCE, a MySQL query for an admin email, and a port 51337 leak checker reveal.
 - [TryHackMe Red: LFI, Hashcat and a Hijacked Beacon to Root](https://classroom.anir0y.in/post/thm-room-red/): TryHackMe Red walkthrough: LFI path traversal bypass, hashcat password mutation, a hijacked reverse shell beacon, and PwnKit CVE-2021-4034 to root.
