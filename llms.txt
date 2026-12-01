@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Scripting: Base64, Port Hopping and AES-GCM in Python](https://classroom.anir0y.in/post/thm-room-scripting/): TryHackMe Scripting walkthrough: Python and Bash solvers for 50 layers of Base64, a port-hopping web server, and an AES-GCM UDP flag server.
 - [TryHackMe HeartBleed: Leaking a Flag from OpenSSL Memory](https://classroom.anir0y.in/post/thm-room-heartbleed/): TryHackMe HeartBleed walkthrough: confirm CVE-2014-0160 with nmap, then an 87-line Python PoC leaks OpenSSL memory and a stale POST body holding the flag.
 - [TryHackMe Fowsniff CTF: leaked hashes to a root MOTD shell](https://classroom.anir0y.in/post/thm-room-ctf/): TryHackMe Fowsniff CTF walkthrough: crack the leaked MD5 dump, brute POP3 with Hydra, loot a temp SSH password, and abuse a group-writable MOTD script to get root.
 - [TryHackMe ToolsRus: Tomcat Manager Upload to Root](https://classroom.anir0y.in/post/thm-room-toolsrus/): TryHackMe ToolsRus walkthrough: dirbuster and nmap enumeration, a Hydra basic-auth crack, then a Tomcat manager WAR upload for a root shell and the flag.
