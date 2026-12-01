@@ -48,7 +48,7 @@ buildExpired = false
 # the /post/ section listing and sitemap.
 [[cascade]]
   robotsNoIndex = true
-  [cascade._target]
+  [cascade.target]
     kind = "{taxonomy,term}"
 
 # Related content: builds internal links between posts, weighted by shared
