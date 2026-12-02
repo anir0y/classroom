@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe TryPwnMe One: Seven Binary Exploitation Challenges](https://classroom.anir0y.in/post/thm-room-trypwnmeone/): TryHackMe TryPwnMe One walkthrough: solve all seven binary exploitation challenges with pwntools, from a stack overflow to shellcode, ret2libc, and format string.
 - [TryHackMe Who's Home: Audit User Accounts to Find the Imposter](https://classroom.anir0y.in/post/thm-room-useraccounts-aoc2026/): TryHackMe Who's Home walkthrough: audit Windows user accounts, filter Event Viewer for 4720 and 4624, and disable the imposter account to find who's home.
 - [TryHackMe Scripting: Base64, Port Hopping and AES-GCM in Python](https://classroom.anir0y.in/post/thm-room-scripting/): TryHackMe Scripting walkthrough: Python and Bash solvers for 50 layers of Base64, a port-hopping web server, and an AES-GCM UDP flag server.
 - [TryHackMe HeartBleed: Leaking a Flag from OpenSSL Memory](https://classroom.anir0y.in/post/thm-room-heartbleed/): TryHackMe HeartBleed walkthrough: confirm CVE-2014-0160 with nmap, then an 87-line Python PoC leaks OpenSSL memory and a stale POST body holding the flag.
