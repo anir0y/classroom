@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:14:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:36:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Key Under the Mat: Password Security in Advent of Cyber 2026</title>
+      <link>https://classroom.anir0y.in/post/thm-room-passwordsecurity-aoc2026/</link>
+      <pubDate>Wed, 02 Dec 2026 21:36:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-passwordsecurity-aoc2026/</guid>
+      <description>TryHackMe Key Under the Mat walkthrough: Advent of Cyber 2026 Day 2 password security, the attacker checklist, OSINT guessing, credential stuffing and MFA.</description>
+    </item>
     <item>
       <title>TryHackMe TryPwnMe One: Seven Binary Exploitation Challenges</title>
       <link>https://classroom.anir0y.in/post/thm-room-trypwnmeone/</link>
