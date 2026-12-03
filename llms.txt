@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Gone Phishing: Spot Phishing Emails in AoC 2026 Day 3](https://classroom.anir0y.in/post/thm-room-phishing-aoc2026/): TryHackMe Gone Phishing walkthrough: Advent of Cyber 2026 Day 3 on how to spot phishing emails, lookalike domains, hover checks and the Wareville inbox flag.
 - [TryHackMe Key Under the Mat: Password Security in Advent of Cyber 2026](https://classroom.anir0y.in/post/thm-room-passwordsecurity-aoc2026/): TryHackMe Key Under the Mat walkthrough: Advent of Cyber 2026 Day 2 password security, the attacker checklist, OSINT guessing, credential stuffing and MFA.
 - [TryHackMe TryPwnMe One: Seven Binary Exploitation Challenges](https://classroom.anir0y.in/post/thm-room-trypwnmeone/): TryHackMe TryPwnMe One walkthrough: solve all seven binary exploitation challenges with pwntools, from a stack overflow to shellcode, ret2libc, and format string.
 - [TryHackMe Who's Home: Audit User Accounts to Find the Imposter](https://classroom.anir0y.in/post/thm-room-useraccounts-aoc2026/): TryHackMe Who's Home walkthrough: audit Windows user accounts, filter Event Viewer for 4720 and 4624, and disable the imposter account to find who's home.
