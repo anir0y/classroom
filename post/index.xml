@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 04:17:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:25:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Contrabando: Double-Encoded LFI to Smuggled RCE</title>
+      <link>https://classroom.anir0y.in/post/thm-room-contrabando/</link>
+      <pubDate>Sun, 06 Dec 2026 18:25:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-contrabando/</guid>
+      <description>TryHackMe Contrabando walkthrough: a double URL-encoded readfile LFI smuggled past an Apache proxy, then CVE-2023-25690 request smuggling, SSRF and SSTI to root.</description>
+    </item>
     <item>
       <title>TryHackMe Open House: OSINT Recon in AoC 2026 Day 5</title>
       <link>https://classroom.anir0y.in/post/thm-room-osint-aoc2026/</link>

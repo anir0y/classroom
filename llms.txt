@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Contrabando: Double-Encoded LFI to Smuggled RCE](https://classroom.anir0y.in/post/thm-room-contrabando/): TryHackMe Contrabando walkthrough: a double URL-encoded readfile LFI smuggled past an Apache proxy, then CVE-2023-25690 request smuggling, SSRF and SSTI to root.
 - [TryHackMe Open House: OSINT Recon in AoC 2026 Day 5](https://classroom.anir0y.in/post/thm-room-osint-aoc2026/): TryHackMe Open House walkthrough: Advent of Cyber 2026 Day 5 OSINT recon, from robots.txt to PDF metadata in exiftool to the staff member behind a username.
 - [TryHackMe /home Alone: Linux CLI Basics in AoC 2026 Day 4](https://classroom.anir0y.in/post/thm-room-linuxcli-aoc2026/): TryHackMe /home Alone walkthrough: Advent of Cyber 2026 Day 4 Linux CLI basics, from pwd and systemctl to the secret hidden in a forgotten Bash CGI script.
 - [TryHackMe Gone Phishing: Spot Phishing Emails in AoC 2026 Day 3](https://classroom.anir0y.in/post/thm-room-phishing-aoc2026/): TryHackMe Gone Phishing walkthrough: Advent of Cyber 2026 Day 3 on how to spot phishing emails, lookalike domains, hover checks and the Wareville inbox flag.
