@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:25:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:47:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe hLLM Alone: How LLMs Work in AoC 2026 Day 6</title>
+      <link>https://classroom.anir0y.in/post/thm-room-llm-aoc2026/</link>
+      <pubDate>Mon, 07 Dec 2026 10:47:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-llm-aoc2026/</guid>
+      <description>TryHackMe hLLM Alone walkthrough (AoC 2026 Day 6): how LLMs work, next-token prediction and hallucination, plus using an LLM to triage a phishing email.</description>
+    </item>
     <item>
       <title>TryHackMe Contrabando: Double-Encoded LFI to Smuggled RCE</title>
       <link>https://classroom.anir0y.in/post/thm-room-contrabando/</link>
