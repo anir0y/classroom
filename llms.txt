@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Supply Chain Attack Vectors: Pickle to Poisoned Prompt](https://classroom.anir0y.in/post/thm-room-supplychain-attack-vectors/): TryHackMe Supply Chain Attack Vectors walkthrough: disassemble a malicious pickle, spot dependency confusion and typosquatting, expose a poisoned prompt template.
 - [TryHackMe hLLM Alone: How LLMs Work in AoC 2026 Day 6](https://classroom.anir0y.in/post/thm-room-llm-aoc2026/): TryHackMe hLLM Alone walkthrough (AoC 2026 Day 6): how LLMs work, next-token prediction and hallucination, plus using an LLM to triage a phishing email.
 - [TryHackMe Contrabando: Double-Encoded LFI to Smuggled RCE](https://classroom.anir0y.in/post/thm-room-contrabando/): TryHackMe Contrabando walkthrough: a double URL-encoded readfile LFI smuggled past an Apache proxy, then CVE-2023-25690 request smuggling, SSRF and SSTI to root.
 - [TryHackMe Open House: OSINT Recon in AoC 2026 Day 5](https://classroom.anir0y.in/post/thm-room-osint-aoc2026/): TryHackMe Open House walkthrough: Advent of Cyber 2026 Day 5 OSINT recon, from robots.txt to PDF metadata in exiftool to the staff member behind a username.

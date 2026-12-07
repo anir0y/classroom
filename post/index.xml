@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:47:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:47:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Supply Chain Attack Vectors: Pickle to Poisoned Prompt</title>
+      <link>https://classroom.anir0y.in/post/thm-room-supplychain-attack-vectors/</link>
+      <pubDate>Mon, 07 Dec 2026 12:47:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-supplychain-attack-vectors/</guid>
+      <description>TryHackMe Supply Chain Attack Vectors walkthrough: disassemble a malicious pickle, spot dependency confusion and typosquatting, expose a poisoned prompt template.</description>
+    </item>
     <item>
       <title>TryHackMe hLLM Alone: How LLMs Work in AoC 2026 Day 6</title>
       <link>https://classroom.anir0y.in/post/thm-room-llm-aoc2026/</link>
