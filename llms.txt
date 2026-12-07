@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Payload: Investigating a Backdoored AI Model](https://classroom.anir0y.in/post/thm-room-payload/): TryHackMe Payload walkthrough: investigate a backdoored AI model, rebuild the timeline, decompile the pickle beacon and recover a split flag.
 - [TryHackMe Securing the AI Supply Chain: Scan, Verify, Audit](https://classroom.anir0y.in/post/thm-room-securing-the-ai-supplychain/): TryHackMe Securing the AI Supply Chain walkthrough: verify checksums, scan pickles with Fickling and ModelScan, find a Keras Lambda layer, audit deps.
 - [TryHackMe Supply Chain Attack Vectors: Pickle to Poisoned Prompt](https://classroom.anir0y.in/post/thm-room-supplychain-attack-vectors/): TryHackMe Supply Chain Attack Vectors walkthrough: disassemble a malicious pickle, spot dependency confusion and typosquatting, expose a poisoned prompt template.
 - [TryHackMe hLLM Alone: How LLMs Work in AoC 2026 Day 6](https://classroom.anir0y.in/post/thm-room-llm-aoc2026/): TryHackMe hLLM Alone walkthrough (AoC 2026 Day 6): how LLMs work, next-token prediction and hallucination, plus using an LLM to triage a phishing email.

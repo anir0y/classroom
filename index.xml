@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:17:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:39:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Payload: Investigating a Backdoored AI Model</title>
+      <link>https://classroom.anir0y.in/post/thm-room-payload/</link>
+      <pubDate>Mon, 07 Dec 2026 20:39:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-payload/</guid>
+      <description>TryHackMe Payload walkthrough: investigate a backdoored AI model, rebuild the timeline, decompile the pickle beacon and recover a split flag.</description>
+    </item>
     <item>
       <title>TryHackMe Securing the AI Supply Chain: Scan, Verify, Audit</title>
       <link>https://classroom.anir0y.in/post/thm-room-securing-the-ai-supplychain/</link>
