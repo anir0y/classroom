@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:51:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:47:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Home (Page) Alone: Web Basics in AoC 2026 Day 7</title>
+      <link>https://classroom.anir0y.in/post/thm-room-webbasics-aoc2026/</link>
+      <pubDate>Tue, 08 Dec 2026 07:47:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-webbasics-aoc2026/</guid>
+      <description>TryHackMe Home (Page) Alone walkthrough (AoC 2026 Day 7): web basics through a phishing page, its HTML and CSS source, the DNS lookup and the HTTP request.</description>
+    </item>
     <item>
       <title>TryHackMe Checkpoint: Auditing a Backdoored AI Code Reviewer</title>
       <link>https://classroom.anir0y.in/post/thm-room-checkpoint/</link>
