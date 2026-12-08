@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:47:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:13:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Sensitive Information Disclosure: RAG Leaks (LLM02)</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sensitiveinformationdisclosure/</link>
+      <pubDate>Tue, 08 Dec 2026 13:13:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sensitiveinformationdisclosure/</guid>
+      <description>TryHackMe Sensitive Information Disclosure walkthrough: how a RAG pipeline leaks data (OWASP LLM02) through broad retrieval, logs and semantic collision.</description>
+    </item>
     <item>
       <title>TryHackMe Home (Page) Alone: Web Basics in AoC 2026 Day 7</title>
       <link>https://classroom.anir0y.in/post/thm-room-webbasics-aoc2026/</link>
