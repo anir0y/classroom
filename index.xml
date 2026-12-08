@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:13:00 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:50:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe UnIndexed: Leaking a Boardroom Flag From a RAG Bot</title>
+      <link>https://classroom.anir0y.in/post/thm-room-unindexedchallenge/</link>
+      <pubDate>Tue, 08 Dec 2026 13:50:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-unindexedchallenge/</guid>
+      <description>TryHackMe UnIndexed walkthrough: probe the Atlas RAG assistant with plain employee questions until board-level data and the boardroom flag leak out.</description>
+    </item>
     <item>
       <title>TryHackMe Sensitive Information Disclosure: RAG Leaks (LLM02)</title>
       <link>https://classroom.anir0y.in/post/thm-room-sensitiveinformationdisclosure/</link>
