@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Lockdown: Fixing Three RAG Leaks in an AI Assistant](https://classroom.anir0y.in/post/thm-room-lockdownai/): TryHackMe Lockdown walkthrough: diagnose three RAG leaks in the Bastion AI assistant and fix them with retrieval filtering, log minimisation and RBAC.
 - [TryHackMe UnIndexed: Leaking a Boardroom Flag From a RAG Bot](https://classroom.anir0y.in/post/thm-room-unindexedchallenge/): TryHackMe UnIndexed walkthrough: probe the Atlas RAG assistant with plain employee questions until board-level data and the boardroom flag leak out.
 - [TryHackMe Sensitive Information Disclosure: RAG Leaks (LLM02)](https://classroom.anir0y.in/post/thm-room-sensitiveinformationdisclosure/): TryHackMe Sensitive Information Disclosure walkthrough: how a RAG pipeline leaks data (OWASP LLM02) through broad retrieval, logs and semantic collision.
 - [TryHackMe Home (Page) Alone: Web Basics in AoC 2026 Day 7](https://classroom.anir0y.in/post/thm-room-webbasics-aoc2026/): TryHackMe Home (Page) Alone walkthrough (AoC 2026 Day 7): web basics through a phishing page, its HTML and CSS source, the DNS lookup and the HTTP request.
