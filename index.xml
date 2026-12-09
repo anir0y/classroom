@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:38:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:46:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Retro: WordPress Creds to SYSTEM via CVE-2017-0213</title>
+      <link>https://classroom.anir0y.in/post/thm-room-retro/</link>
+      <pubDate>Wed, 09 Dec 2026 14:46:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-retro/</guid>
+      <description>TryHackMe Retro walkthrough: find a WordPress blog, loot a leaked comment for RDP creds, then elevate to SYSTEM with CVE-2017-0213 and a double-extension flag.</description>
+    </item>
     <item>
       <title>TryHackMe Behind Every Door: Gobuster in AoC 2026 Day 8</title>
       <link>https://classroom.anir0y.in/post/thm-room-directorybruteforcing-aoc2026/</link>

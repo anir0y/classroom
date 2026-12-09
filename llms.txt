@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Retro: WordPress Creds to SYSTEM via CVE-2017-0213](https://classroom.anir0y.in/post/thm-room-retro/): TryHackMe Retro walkthrough: find a WordPress blog, loot a leaked comment for RDP creds, then elevate to SYSTEM with CVE-2017-0213 and a double-extension flag.
 - [TryHackMe Behind Every Door: Gobuster in AoC 2026 Day 8](https://classroom.anir0y.in/post/thm-room-directorybruteforcing-aoc2026/): TryHackMe Behind Every Door walkthrough (AoC 2026 Day 8): Gobuster finds a hidden /admin panel and an exposed config.env that hands over the admin password.
 - [TryHackMe Chrome: From an SMB PCAP to Saved Chrome Passwords](https://classroom.anir0y.in/post/thm-room-chrome/): TryHackMe Chrome walkthrough: carve an encrypted SMB transfer from a PCAP, crack the DPAPI master key and decrypt saved Chrome passwords from Login Data.
 - [TryHackMe Lockdown: Fixing Three RAG Leaks in an AI Assistant](https://classroom.anir0y.in/post/thm-room-lockdownai/): TryHackMe Lockdown walkthrough: diagnose three RAG leaks in the Bastion AI assistant and fix them with retrieval filtering, log minimisation and RBAC.
