@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Behind Every Door: Gobuster in AoC 2026 Day 8](https://classroom.anir0y.in/post/thm-room-directorybruteforcing-aoc2026/): TryHackMe Behind Every Door walkthrough (AoC 2026 Day 8): Gobuster finds a hidden /admin panel and an exposed config.env that hands over the admin password.
 - [TryHackMe Chrome: From an SMB PCAP to Saved Chrome Passwords](https://classroom.anir0y.in/post/thm-room-chrome/): TryHackMe Chrome walkthrough: carve an encrypted SMB transfer from a PCAP, crack the DPAPI master key and decrypt saved Chrome passwords from Login Data.
 - [TryHackMe Lockdown: Fixing Three RAG Leaks in an AI Assistant](https://classroom.anir0y.in/post/thm-room-lockdownai/): TryHackMe Lockdown walkthrough: diagnose three RAG leaks in the Bastion AI assistant and fix them with retrieval filtering, log minimisation and RBAC.
 - [TryHackMe UnIndexed: Leaking a Boardroom Flag From a RAG Bot](https://classroom.anir0y.in/post/thm-room-unindexedchallenge/): TryHackMe UnIndexed walkthrough: probe the Atlas RAG assistant with plain employee questions until board-level data and the boardroom flag leak out.
