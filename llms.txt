@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Publisher: SPIP RCE and an AppArmor Loophole to Root](https://classroom.anir0y.in/post/thm-room-publisher/): TryHackMe Publisher walkthrough: SPIP 4.2 CVE-2023-27372 RCE, a world-readable SSH key pivot, and an at-job that escapes AppArmor to abuse a SUID binary for root.
 - [TryHackMe Compiled: Reversing a scanf and strcmp Password Check](https://classroom.anir0y.in/post/thm-room-compiled/): TryHackMe Compiled walkthrough: use strings and objdump to reverse an ELF password check, decode the scanf format and strcmp traps, and recover the password.
 - [TryHackMe Retro: WordPress Creds to SYSTEM via CVE-2017-0213](https://classroom.anir0y.in/post/thm-room-retro/): TryHackMe Retro walkthrough: find a WordPress blog, loot a leaked comment for RDP creds, then elevate to SYSTEM with CVE-2017-0213 and a double-extension flag.
 - [TryHackMe Behind Every Door: Gobuster in AoC 2026 Day 8](https://classroom.anir0y.in/post/thm-room-directorybruteforcing-aoc2026/): TryHackMe Behind Every Door walkthrough (AoC 2026 Day 8): Gobuster finds a hidden /admin panel and an exposed config.env that hands over the admin password.
