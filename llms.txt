@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Investigating Windows 2.0: WMI Backdoor, Loki and YARA](https://classroom.anir0y.in/post/thm-room-investigatingwindows2/): TryHackMe Investigating Windows 2.0 walkthrough: trace a WMI backdoor, catch short-lived processes in Procmon, read a Loki scan and finish a YARA rule.
 - [TryHackMe Next Door Neighbour: IDOR in AoC 2026 Day 9](https://classroom.anir0y.in/post/thm-room-idor-aoc2026/): Walk through TryHackMe Next Door Neighbour, AoC 2026 Day 9: log in, change the user_id parameter to read another subscriber account, and loot the IDOR flag.
 - [TryHackMe Publisher: SPIP RCE and an AppArmor Loophole to Root](https://classroom.anir0y.in/post/thm-room-publisher/): TryHackMe Publisher walkthrough: SPIP 4.2 CVE-2023-27372 RCE, a world-readable SSH key pivot, and an at-job that escapes AppArmor to abuse a SUID binary for root.
 - [TryHackMe Compiled: Reversing a scanf and strcmp Password Check](https://classroom.anir0y.in/post/thm-room-compiled/): TryHackMe Compiled walkthrough: use strings and objdump to reverse an ELF password check, decode the scanf format and strcmp traps, and recover the password.
