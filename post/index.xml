@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:26:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:24:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Let Myself In: SQL Injection Login Bypass (AoC 2026)</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sqli-letmyself-in-aoc2026/</link>
+      <pubDate>Thu, 10 Dec 2026 22:24:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sqli-letmyself-in-aoc2026/</guid>
+      <description>TryHackMe Let Myself In (Advent of Cyber 2026 Day 10) walkthrough: bypass the Bank of Wareville admin login with a classic OR 1=1 SQL injection payload.</description>
+    </item>
     <item>
       <title>TryHackMe Investigating Windows 2.0: WMI Backdoor, Loki and YARA</title>
       <link>https://classroom.anir0y.in/post/thm-room-investigatingwindows2/</link>
