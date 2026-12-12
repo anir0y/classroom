@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:11:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Squid Game: Five Maldocs, One Cobalt Strike Stager</title>
+      <link>https://classroom.anir0y.in/post/thm-room-squidgameroom/</link>
+      <pubDate>Sat, 12 Dec 2026 16:11:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-squidgameroom/</guid>
+      <description>TryHackMe Squid Game walkthrough: five maldocs unpacked with oletools, XOR and Base64 decoding, ending in a Cobalt Strike stager emulated with scdbg.</description>
+    </item>
     <item>
       <title>TryHackMe Say the Magic Words: AoC 2026 Prompt Injection</title>
       <link>https://classroom.anir0y.in/post/thm-room-promptinjection-aoc2026/</link>

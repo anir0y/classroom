@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Squid Game: Five Maldocs, One Cobalt Strike Stager](https://classroom.anir0y.in/post/thm-room-squidgameroom/): TryHackMe Squid Game walkthrough: five maldocs unpacked with oletools, XOR and Base64 decoding, ending in a Cobalt Strike stager emulated with scdbg.
 - [TryHackMe Say the Magic Words: AoC 2026 Prompt Injection](https://classroom.anir0y.in/post/thm-room-promptinjection-aoc2026/): Walk through TryHackMe Say the Magic Words, AoC 2026 Day 11: probe WarevilleBot, then use a direct prompt injection to leak its private calendar flag.
 - [TryHackMe Let Myself In: SQL Injection Login Bypass (AoC 2026)](https://classroom.anir0y.in/post/thm-room-sqli-letmyself-in-aoc2026/): TryHackMe Let Myself In (Advent of Cyber 2026 Day 10) walkthrough: bypass the Bank of Wareville admin login with a classic OR 1=1 SQL injection payload.
 - [TryHackMe Investigating Windows 2.0: WMI Backdoor, Loki and YARA](https://classroom.anir0y.in/post/thm-room-investigatingwindows2/): TryHackMe Investigating Windows 2.0 walkthrough: trace a WMI backdoor, catch short-lived processes in Procmon, read a Loki scan and finish a YARA rule.
