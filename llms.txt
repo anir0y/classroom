@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe The Pickpocket: Info Stealers in AoC 2026 Day 14](https://classroom.anir0y.in/post/thm-room-malwareawareness-aoc2026/): TryHackMe The Pickpocket walkthrough, AoC 2026 Day 14: watch an info stealer decrypt saved Chrome passwords, then fail against a locked KeePass vault.
 - [TryHackMe Sakura Room: OSINT From SVG Metadata to Home WiFi](https://classroom.anir0y.in/post/thm-room-sakura/): TryHackMe Sakura Room walkthrough: an OSINT chain from SVG metadata to GitHub history, an Ethereum wallet, a renamed Twitter account and a home WiFi BSSID.
 - [TryHackMe Dead End?: Memory and Disk Forensics to a Split Flag](https://classroom.anir0y.in/post/thm-room-deadend/): Dead End? TryHackMe DFIR walkthrough: Volatility3 finds a svchost reverse shell in the memory image, then FTK Imager and the BAM key rebuild the flag from the disk.
 - [TryHackMe Neighbourhood Watch: SOC Triage in AoC 2026 Day 13](https://classroom.anir0y.in/post/thm-room-socfundamentals-aoc2026/): Walk through TryHackMe Neighbourhood Watch, AoC 2026 Day 13: read SIEM records, tell an event from an alert, weigh context, and escalate a grid blackout lead.
