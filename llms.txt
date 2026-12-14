@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Neighbourhood Watch: SOC Triage in AoC 2026 Day 13](https://classroom.anir0y.in/post/thm-room-socfundamentals-aoc2026/): Walk through TryHackMe Neighbourhood Watch, AoC 2026 Day 13: read SIEM records, tell an event from an alert, weigh context, and escalate a grid blackout lead.
 - [TryHackMe Last Cookie Standing: Web Race Condition (AoC 2026)](https://classroom.anir0y.in/post/thm-room-raceconditions-aoc2026/): TryHackMe Last Cookie Standing (Advent of Cyber 2026 Day 12): exploit a web race condition with concurrent POST requests to mint duplicate investigation tokens.
 - [TryHackMe Squid Game: Five Maldocs, One Cobalt Strike Stager](https://classroom.anir0y.in/post/thm-room-squidgameroom/): TryHackMe Squid Game walkthrough: five maldocs unpacked with oletools, XOR and Base64 decoding, ending in a Cobalt Strike stager emulated with scdbg.
 - [TryHackMe Say the Magic Words: AoC 2026 Prompt Injection](https://classroom.anir0y.in/post/thm-room-promptinjection-aoc2026/): Walk through TryHackMe Say the Magic Words, AoC 2026 Day 11: probe WarevilleBot, then use a direct prompt injection to leak its private calendar flag.
