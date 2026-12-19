@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:04:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:20:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Footprints in the Snow: SSH Brute-Force Log Analysis</title>
+      <link>https://classroom.anir0y.in/post/thm-room-loganalysis-aoc2026/</link>
+      <pubDate>Sat, 19 Dec 2026 11:20:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-loganalysis-aoc2026/</guid>
+      <description>TryHackMe Footprints in the Snow (Advent of Cyber 2026 Day 16): read Linux auth.log with grep to trace an SSH brute-force, the targeted users, and the crack.</description>
+    </item>
     <item>
       <title>TryHackMe Who Turned Out the Lights: Wireshark Traffic Analysis</title>
       <link>https://classroom.anir0y.in/post/thm-room-networktrafficanalysis-aoc2026/</link>

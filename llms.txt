@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Footprints in the Snow: SSH Brute-Force Log Analysis](https://classroom.anir0y.in/post/thm-room-loganalysis-aoc2026/): TryHackMe Footprints in the Snow (Advent of Cyber 2026 Day 16): read Linux auth.log with grep to trace an SSH brute-force, the targeted users, and the crack.
 - [TryHackMe Who Turned Out the Lights: Wireshark Traffic Analysis](https://classroom.anir0y.in/post/thm-room-networktrafficanalysis-aoc2026/): TryHackMe Who Turned Out the Lights (Advent of Cyber 2026): use Wireshark traffic analysis and Follow HTTP Stream to trace the GET Bandits' blackout in Wareville.
 - [TryHackMe The Pickpocket: Info Stealers in AoC 2026 Day 14](https://classroom.anir0y.in/post/thm-room-malwareawareness-aoc2026/): TryHackMe The Pickpocket walkthrough, AoC 2026 Day 14: watch an info stealer decrypt saved Chrome passwords, then fail against a locked KeePass vault.
 - [TryHackMe Sakura Room: OSINT From SVG Metadata to Home WiFi](https://classroom.anir0y.in/post/thm-room-sakura/): TryHackMe Sakura Room walkthrough: an OSINT chain from SVG metadata to GitHub history, an Ethereum wallet, a renamed Twitter account and a home WiFi BSSID.
