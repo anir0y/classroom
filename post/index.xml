@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:40:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:40:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Battle Plan: Scope, Evidence and Safe Proof</title>
+      <link>https://classroom.anir0y.in/post/thm-room-battleplan-aoc2026/</link>
+      <pubDate>Sat, 19 Dec 2026 21:40:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-battleplan-aoc2026/</guid>
+      <description>TryHackMe Battle Plan walkthrough: read the brief for scope, build an attack path from evidence, prove the risk with safe reversible proof, then stop.</description>
+    </item>
     <item>
       <title>TryHackMe 0x41haz: Repair an ELF Header to Crack the Password</title>
       <link>https://classroom.anir0y.in/post/thm-room-0x41haz/</link>
