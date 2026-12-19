@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:20:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:00:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Unwrap the Evidence: Magic Byte Repair and Forensics</title>
+      <link>https://classroom.anir0y.in/post/thm-room-digitalforensics-aoc2026/</link>
+      <pubDate>Sat, 19 Dec 2026 14:00:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-digitalforensics-aoc2026/</guid>
+      <description>TryHackMe Unwrap the Evidence (Advent of Cyber 2026 Day 17): repair a corrupted JPEG&amp;#39;s magic bytes, read EXIF with exiftool, then binwalk a hidden encrypted zip.</description>
+    </item>
     <item>
       <title>TryHackMe Footprints in the Snow: SSH Brute-Force Log Analysis</title>
       <link>https://classroom.anir0y.in/post/thm-room-loganalysis-aoc2026/</link>
