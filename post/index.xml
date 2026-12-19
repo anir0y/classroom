@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:00:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:41:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Homemade: A Living Off the Land LOLBin Attack Chain</title>
+      <link>https://classroom.anir0y.in/post/thm-room-livingofftheland-aoc2026/</link>
+      <pubDate>Sat, 19 Dec 2026 14:41:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-livingofftheland-aoc2026/</guid>
+      <description>TryHackMe Homemade (Advent of Cyber 2026 Day 18): reconstruct a fileless Living Off the Land LOLBin attack chain from Sysmon logs, from ClickFix to persistence.</description>
+    </item>
     <item>
       <title>TryHackMe Unwrap the Evidence: Magic Byte Repair and Forensics</title>
       <link>https://classroom.anir0y.in/post/thm-room-digitalforensics-aoc2026/</link>
