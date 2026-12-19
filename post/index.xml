@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:41:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:30:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe MBR and GPT Analysis: Boot Record Forensics</title>
+      <link>https://classroom.anir0y.in/post/thm-room-mbrgptanalysis/</link>
+      <pubDate>Sat, 19 Dec 2026 16:30:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-mbrgptanalysis/</guid>
+      <description>TryHackMe MBR and GPT Analysis walkthrough: parse MBR partition tables, repair a wiped boot record, read GPT type GUIDs, and carve a hidden EFI bootkit string.</description>
+    </item>
     <item>
       <title>TryHackMe Homemade: A Living Off the Land LOLBin Attack Chain</title>
       <link>https://classroom.anir0y.in/post/thm-room-livingofftheland-aoc2026/</link>

@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe MBR and GPT Analysis: Boot Record Forensics](https://classroom.anir0y.in/post/thm-room-mbrgptanalysis/): TryHackMe MBR and GPT Analysis walkthrough: parse MBR partition tables, repair a wiped boot record, read GPT type GUIDs, and carve a hidden EFI bootkit string.
 - [TryHackMe Homemade: A Living Off the Land LOLBin Attack Chain](https://classroom.anir0y.in/post/thm-room-livingofftheland-aoc2026/): TryHackMe Homemade (Advent of Cyber 2026 Day 18): reconstruct a fileless Living Off the Land LOLBin attack chain from Sysmon logs, from ClickFix to persistence.
 - [TryHackMe Unwrap the Evidence: Magic Byte Repair and Forensics](https://classroom.anir0y.in/post/thm-room-digitalforensics-aoc2026/): TryHackMe Unwrap the Evidence (Advent of Cyber 2026 Day 17): repair a corrupted JPEG's magic bytes, read EXIF with exiftool, then binwalk a hidden encrypted zip.
 - [TryHackMe Footprints in the Snow: SSH Brute-Force Log Analysis](https://classroom.anir0y.in/post/thm-room-loganalysis-aoc2026/): TryHackMe Footprints in the Snow (Advent of Cyber 2026 Day 16): read Linux auth.log with grep to trace an SSH brute-force, the targeted users, and the crack.
