@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:40:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe 0x41haz: Repair an ELF Header to Crack the Password</title>
+      <link>https://classroom.anir0y.in/post/thm-room-0x41haz/</link>
+      <pubDate>Sat, 19 Dec 2026 17:40:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-0x41haz/</guid>
+      <description>TryHackMe 0x41haz walkthrough: repair a corrupted ELF header byte so the binary parses, disassemble main with objdump, and read the crackme password off the stack.</description>
+    </item>
     <item>
       <title>TryHackMe MBR and GPT Analysis: Boot Record Forensics</title>
       <link>https://classroom.anir0y.in/post/thm-room-mbrgptanalysis/</link>
