@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Creative: SSRF File-Read to LD_PRELOAD Root](https://classroom.anir0y.in/post/thm-room-creative/): TryHackMe Creative walkthrough: abuse a beta vhost SSRF to read any file, loot an encrypted SSH key, crack it, then escalate to root with an LD_PRELOAD sudo rule.
 - [TryHackMe The Return of the Yeti: Crack WPA, Decrypt RDP](https://classroom.anir0y.in/post/thm-room-returnoftheyeti/): TryHackMe The Return of the Yeti walkthrough: crack the WPA handshake, decrypt the WiFi, steal the RDP cert with mimikatz, then decrypt the RDP session.
 - [TryHackMe Battle Plan: Scope, Evidence and Safe Proof](https://classroom.anir0y.in/post/thm-room-battleplan-aoc2026/): TryHackMe Battle Plan walkthrough: read the brief for scope, build an attack path from evidence, prove the risk with safe reversible proof, then stop.
 - [TryHackMe 0x41haz: Repair an ELF Header to Crack the Password](https://classroom.anir0y.in/post/thm-room-0x41haz/): TryHackMe 0x41haz walkthrough: repair a corrupted ELF header byte so the binary parses, disassemble main with objdump, and read the crackme password off the stack.

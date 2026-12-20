@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:02:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:10:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Creative: SSRF File-Read to LD_PRELOAD Root</title>
+      <link>https://classroom.anir0y.in/post/thm-room-creative/</link>
+      <pubDate>Sun, 20 Dec 2026 22:10:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-creative/</guid>
+      <description>TryHackMe Creative walkthrough: abuse a beta vhost SSRF to read any file, loot an encrypted SSH key, crack it, then escalate to root with an LD_PRELOAD sudo rule.</description>
+    </item>
     <item>
       <title>TryHackMe The Return of the Yeti: Crack WPA, Decrypt RDP</title>
       <link>https://classroom.anir0y.in/post/thm-room-returnoftheyeti/</link>
