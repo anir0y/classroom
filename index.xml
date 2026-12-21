@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:09:00 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:14:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe The Unwinnable Game: Forged Score to Relay Root</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sq1-unwinnable-game/</link>
+      <pubDate>Mon, 21 Dec 2026 09:14:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sq1-unwinnable-game/</guid>
+      <description>TryHackMe The Unwinnable Game walkthrough: forge the client-side HMAC score to reach the vault, command-inject the recovery relay, and chain to root.</description>
+    </item>
     <item>
       <title>TryHackMe FAT32 Analysis: Hidden and Deleted File Forensics</title>
       <link>https://classroom.anir0y.in/post/thm-room-fat32analysis/</link>

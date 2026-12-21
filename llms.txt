@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe The Unwinnable Game: Forged Score to Relay Root](https://classroom.anir0y.in/post/thm-room-sq1-unwinnable-game/): TryHackMe The Unwinnable Game walkthrough: forge the client-side HMAC score to reach the vault, command-inject the recovery relay, and chain to root.
 - [TryHackMe FAT32 Analysis: Hidden and Deleted File Forensics](https://classroom.anir0y.in/post/thm-room-fat32analysis/): TryHackMe FAT32 Analysis walkthrough: parse the FAT32 boot sector and cluster chains, then recover hidden, deleted, and timestomped files for every flag.
 - [TryHackMe Casing the Joint: nmap Recon to a Port-Knock Flag](https://classroom.anir0y.in/post/thm-room-casing-aoc2026/): TryHackMe Casing the Joint (AoC 2026 Day 20): nmap the grid server, read a UDP beacon's port-knock sequence, knock to open a hidden port, and grab the flag.
 - [TryHackMe Creative: SSRF File-Read to LD_PRELOAD Root](https://classroom.anir0y.in/post/thm-room-creative/): TryHackMe Creative walkthrough: abuse a beta vhost SSRF to read any file, loot an encrypted SSH key, crack it, then escalate to root with an LD_PRELOAD sudo rule.
