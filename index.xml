@@ -6,8 +6,57 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:14:00 +0530</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:58:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe IAM Home Alone: AWS IAM Privilege Escalation</title>
+      <link>https://classroom.anir0y.in/post/thm-room-iam-home-alone/</link>
+      <pubDate>Wed, 23 Dec 2026 22:58:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-iam-home-alone/</guid>
+      <description>TryHackMe IAM Home Alone walkthrough: enumerate AWS IAM users, assume a role, loot an S3 vault, and chain the ops role for privilege escalation to the flag.</description>
+    </item>
+    <item>
+      <title>TryHackMe EXT Analysis: ext4 Inodes, Timestomps and Deleted Files</title>
+      <link>https://classroom.anir0y.in/post/thm-room-extanalysis/</link>
+      <pubDate>Wed, 23 Dec 2026 21:42:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-extanalysis/</guid>
+      <description>TryHackMe EXT Analysis walkthrough: parse the ext4 superblock and inode structs, then use stat, debugfs and strings to find inodes, a timestomp and a deleted flag.</description>
+    </item>
+    <item>
+      <title>TryHackMe Booby-Trapped Invite: Indirect Prompt Injection</title>
+      <link>https://classroom.anir0y.in/post/thm-room-boobytrapped-invite/</link>
+      <pubDate>Wed, 23 Dec 2026 12:54:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-boobytrapped-invite/</guid>
+      <description>TryHackMe Booby-Trapped Invite walkthrough: plant an indirect prompt injection in a calendar event to hijack an AI scheduling agent and exfiltrate the flag.</description>
+    </item>
+    <item>
+      <title>TryHackMe Smol: WordPress LFI to RCE and Password-Reuse Root</title>
+      <link>https://classroom.anir0y.in/post/thm-room-smol/</link>
+      <pubDate>Wed, 23 Dec 2026 10:30:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-smol/</guid>
+      <description>TryHackMe Smol walkthrough: a JSmol2WP LFI leaks the WordPress DB creds, a backdoored plugin gives RCE, and password reuse chains to a sudo-ALL root.</description>
+    </item>
+    <item>
+      <title>TryHackMe NTFS Analysis: MFT, USN Journal and $I30 Forensics</title>
+      <link>https://classroom.anir0y.in/post/thm-room-ntfsanalysis/</link>
+      <pubDate>Tue, 22 Dec 2026 01:45:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-ntfsanalysis/</guid>
+      <description>TryHackMe NTFS Analysis walkthrough: carve the MFT, USN journal and $I30 with FTK Imager and MFTECmd to recover a hidden flag and a delete timeline.</description>
+    </item>
+    <item>
+      <title>TryHackMe Top of the Stairs: CVE-2025-32463 Sudo to Root</title>
+      <link>https://classroom.anir0y.in/post/thm-room-topstairs/</link>
+      <pubDate>Mon, 21 Dec 2026 23:01:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-topstairs/</guid>
+      <description>TryHackMe Top of the Stairs walkthrough: SSH in as a low-privilege user, then exploit CVE-2025-32463 (sudo --chroot) to load a malicious NSS library and get root.</description>
+    </item>
+    <item>
+      <title>TryHackMe Injectus IX: Prompt Injection to Embedding Inversion</title>
+      <link>https://classroom.anir0y.in/post/thm-room-injectusix/</link>
+      <pubDate>Mon, 21 Dec 2026 15:10:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-injectusix/</guid>
+      <description>TryHackMe Injectus IX: a tokenizer prompt-injection bypass, a trojaned classifier backdoor trigger, and FaceNet embedding inversion to forge a captain&amp;#39;s face.</description>
+    </item>
     <item>
       <title>TryHackMe The Unwinnable Game: Forged Score to Relay Root</title>
       <link>https://classroom.anir0y.in/post/thm-room-sq1-unwinnable-game/</link>
