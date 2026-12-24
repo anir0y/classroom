@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:10:00 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:31:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Merry Christmas, Ya Filthy Animal: AoC 2026 Finale</title>
+      <link>https://classroom.anir0y.in/post/thm-room-finalstand/</link>
+      <pubDate>Thu, 24 Dec 2026 22:31:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-finalstand/</guid>
+      <description>TryHackMe Merry Christmas, Ya Filthy Animal walkthrough: beat the AoC 2026 Day 24 peg-shooter finale, or pull the flag straight out of the game bundle with atob.</description>
+    </item>
     <item>
       <title>TryHackMe File Carving: Header and Footer Recovery from Disk Images</title>
       <link>https://classroom.anir0y.in/post/thm-room-filecarving/</link>
