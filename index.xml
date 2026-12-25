@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:26:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:23:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Box Office: MP4 and ELF Polyglot with a Sokoban</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sq2-box-office-4npjbgdt/</link>
+      <pubDate>Fri, 25 Dec 2026 14:23:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sq2-box-office-4npjbgdt/</guid>
+      <description>TryHackMe Box Office walkthrough: find a hidden MP4 atom, patch 64 bytes to turn the video into an ELF polyglot, and solve the Sokoban inside with BFS.</description>
+    </item>
     <item>
       <title>TryHackMe Carnage: Cobalt Strike C2 Wireshark Analysis</title>
       <link>https://classroom.anir0y.in/post/thm-room-c2carnage/</link>
