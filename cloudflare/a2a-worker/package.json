@@ -13,10 +13,10 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "0.20.3",
+    "@cloudflare/vitest-plugin": "1.13.2",
     "@types/node": "26.2.0",
     "typescript": "7.0.2",
-    "vitest": "4.1.10",
-    "wrangler": "4.120.0"
+    "vitest": "4.1.12",
+    "wrangler": "4.177.0"
   }
 }
