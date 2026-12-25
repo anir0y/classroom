@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:23:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:10:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Doctors Orders: DICOM Command Injection on a Hospital PACS</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sq3-doctors-orders/</link>
+      <pubDate>Fri, 25 Dec 2026 15:10:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sq3-doctors-orders/</guid>
+      <description>TryHackMe Doctors Orders walkthrough: OSINT a PeakBook handle into a shared password, OCR a modality console photo for the PACS AE title, then abuse a DICOM C-STORE InstitutionName tag for command injection and root a hospital imaging server.</description>
+    </item>
     <item>
       <title>TryHackMe Box Office: MP4 and ELF Polyglot with a Sokoban</title>
       <link>https://classroom.anir0y.in/post/thm-room-sq2-box-office-4npjbgdt/</link>

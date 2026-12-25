@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Doctors Orders: DICOM Command Injection on a Hospital PACS](https://classroom.anir0y.in/post/thm-room-sq3-doctors-orders/): TryHackMe Doctors Orders walkthrough: OSINT a PeakBook handle into a shared password, OCR a modality console photo for the PACS AE title, then abuse a DICOM C-STORE InstitutionName tag for command injection and root a hospital imaging server.
 - [TryHackMe Box Office: MP4 and ELF Polyglot with a Sokoban](https://classroom.anir0y.in/post/thm-room-sq2-box-office-4npjbgdt/): TryHackMe Box Office walkthrough: find a hidden MP4 atom, patch 64 bytes to turn the video into an ELF polyglot, and solve the Sokoban inside with BFS.
 - [TryHackMe Carnage: Cobalt Strike C2 Wireshark Analysis](https://classroom.anir0y.in/post/thm-room-c2carnage/): TryHackMe Carnage walkthrough: Wireshark analysis of a macro infection, from the zip download to two Cobalt Strike C2 servers, POST beacons and SMTP malspam.
 - [TryHackMe Merry Christmas, Ya Filthy Animal: AoC 2026 Finale](https://classroom.anir0y.in/post/thm-room-finalstand/): TryHackMe Merry Christmas, Ya Filthy Animal walkthrough: beat the AoC 2026 Day 24 peg-shooter finale, or pull the flag straight out of the game bundle with atob.
