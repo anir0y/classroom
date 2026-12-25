@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Carnage: Cobalt Strike C2 Wireshark Analysis](https://classroom.anir0y.in/post/thm-room-c2carnage/): TryHackMe Carnage walkthrough: Wireshark analysis of a macro infection, from the zip download to two Cobalt Strike C2 servers, POST beacons and SMTP malspam.
 - [TryHackMe Merry Christmas, Ya Filthy Animal: AoC 2026 Finale](https://classroom.anir0y.in/post/thm-room-finalstand/): TryHackMe Merry Christmas, Ya Filthy Animal walkthrough: beat the AoC 2026 Day 24 peg-shooter finale, or pull the flag straight out of the game bundle with atob.
 - [TryHackMe File Carving: Header and Footer Recovery from Disk Images](https://classroom.anir0y.in/post/thm-room-filecarving/): TryHackMe File Carving walkthrough: find files by their header and footer signatures and carve them out of raw disk images with dd, binwalk and foremost.
 - [TryHackMe IAM Home Alone: AWS IAM Privilege Escalation](https://classroom.anir0y.in/post/thm-room-iam-home-alone/): TryHackMe IAM Home Alone walkthrough: enumerate AWS IAM users, assume a role, loot an S3 vault, and chain the ops role for privilege escalation to the flag.

@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:31:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:26:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe Carnage: Cobalt Strike C2 Wireshark Analysis</title>
+      <link>https://classroom.anir0y.in/post/thm-room-c2carnage/</link>
+      <pubDate>Fri, 25 Dec 2026 11:26:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-c2carnage/</guid>
+      <description>TryHackMe Carnage walkthrough: Wireshark analysis of a macro infection, from the zip download to two Cobalt Strike C2 servers, POST beacons and SMTP malspam.</description>
+    </item>
     <item>
       <title>TryHackMe Merry Christmas, Ya Filthy Animal: AoC 2026 Finale</title>
       <link>https://classroom.anir0y.in/post/thm-room-finalstand/</link>
