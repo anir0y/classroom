@@ -6,8 +6,15 @@
     <description>Recent content on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:25:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:20:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe The Stream: Prompt Injection to Cloud Summit</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sq8-the-stream/</link>
+      <pubDate>Sat, 26 Dec 2026 23:20:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sq8-the-stream/</guid>
+      <description>The Stream walkthrough: use indirect prompt injection to read a private repo, ride OIDC federation into the cloud, then cross a stale trust to the summit.</description>
+    </item>
     <item>
       <title>TryHackMe Peak 404: Two Paths to One Summit Beacon</title>
       <link>https://classroom.anir0y.in/post/thm-room-sq7-peak404/</link>

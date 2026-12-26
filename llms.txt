@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe The Stream: Prompt Injection to Cloud Summit](https://classroom.anir0y.in/post/thm-room-sq8-the-stream/): The Stream walkthrough: use indirect prompt injection to read a private repo, ride OIDC federation into the cloud, then cross a stale trust to the summit.
 - [TryHackMe Peak 404: Two Paths to One Summit Beacon](https://classroom.anir0y.in/post/thm-room-sq7-peak404/): Peak 404 walkthrough: forge a cookie role with MD5 length extension, carve a permit from a PNG, then trade keys across two paths to light the summit beacon.
 - [TryHackMe The Matryoshka: Six Rings to a Docker Escape](https://classroom.anir0y.in/post/thm-room-sq6-the-matryoshka/): The Matryoshka walkthrough: cut past 275 decoy ports to a Jinja2 SSTI portal, then a yaml.load builder, an unauth deploy runner, and a Docker-socket escape.
 - [TryHackMe Silent Night: DLL Sideload to Weak-RSA TLS](https://classroom.anir0y.in/post/thm-room-sq5-silent-night/): Silent Night walkthrough: pull a rogue DLL from a memory image, rebuild its XOR depot token, Fermat-factor a weak RSA key to decrypt TLS, then RC4-unseal the flag.
