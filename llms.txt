@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe The Matryoshka: Six Rings to a Docker Escape](https://classroom.anir0y.in/post/thm-room-sq6-the-matryoshka/): The Matryoshka walkthrough: cut past 275 decoy ports to a Jinja2 SSTI portal, then a yaml.load builder, an unauth deploy runner, and a Docker-socket escape.
 - [TryHackMe Silent Night: DLL Sideload to Weak-RSA TLS](https://classroom.anir0y.in/post/thm-room-sq5-silent-night/): Silent Night walkthrough: pull a rogue DLL from a memory image, rebuild its XOR depot token, Fermat-factor a weak RSA key to decrypt TLS, then RC4-unseal the flag.
 - [TryHackMe Hand-Me-Down: Crash Dump to a SYSTEM Handle](https://classroom.anir0y.in/post/thm-room-sq4-hand-me-down/): Hand-Me-Down walkthrough: carve a monitoring agent licence key from a svchost crash dump, then steal a leaked SYSTEM handle and parent-process-spoof to a shell.
 - [TryHackMe Doctors Orders: DICOM Command Injection on a Hospital PACS](https://classroom.anir0y.in/post/thm-room-sq3-doctors-orders/): TryHackMe Doctors Orders walkthrough: OSINT a PeakBook handle into a shared password, OCR a modality console photo for the PACS AE title, then abuse a DICOM C-STORE InstitutionName tag for command injection and root a hospital imaging server.
