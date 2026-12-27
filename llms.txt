@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe SQ10 Mt. Ransummit: ADCS PKINIT to the Vault](https://classroom.anir0y.in/post/thm-room-sq10-the-scaling-of-mt-ransummit/): SQ10 Mt. Ransummit walkthrough: abuse ADCS PKI writes to forge a rogue CA, pass PKINIT as the DC, recover three Shamir shares, and unlock the Summit vault.
 - [TryHackMe SQ9 CAN-mas: Object Injection to the CAN Bus](https://classroom.anir0y.in/post/thm-room-sq9-dashing-through-the-canmas/): SQ9 Dashing Through the CAN-mas walkthrough: chain a PHP object injection to root, slip a SQL injection past a Flask WAF via JSON, then unlock a crc32 CAN gateway.
 - [TryHackMe Mt. Ransummit: Shamir Secret Sharing Unlock](https://classroom.anir0y.in/post/thm-room-mt-ransummit-unlock/): The Mt. Ransummit unlock is a 6-of-9 Shamir secret sharing gate. Rebuild the ticket from the sidequest flags and see why its required slot is only cosmetic.
 - [TryHackMe The Stream: Prompt Injection to Cloud Summit](https://classroom.anir0y.in/post/thm-room-sq8-the-stream/): The Stream walkthrough: use indirect prompt injection to read a private repo, ride OIDC federation into the cloud, then cross a stale trust to the summit.
