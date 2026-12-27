@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:34:00 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:20:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe SQ9 CAN-mas: Object Injection to the CAN Bus</title>
+      <link>https://classroom.anir0y.in/post/thm-room-sq9-dashing-through-the-canmas/</link>
+      <pubDate>Sun, 27 Dec 2026 15:20:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-sq9-dashing-through-the-canmas/</guid>
+      <description>SQ9 Dashing Through the CAN-mas walkthrough: chain a PHP object injection to root, slip a SQL injection past a Flask WAF via JSON, then unlock a crc32 CAN gateway.</description>
+    </item>
     <item>
       <title>TryHackMe Mt. Ransummit: Shamir Secret Sharing Unlock</title>
       <link>https://classroom.anir0y.in/post/thm-room-mt-ransummit-unlock/</link>
