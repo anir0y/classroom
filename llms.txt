@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe n8n CVE-2026-119408: Hidden Node Sandbox Escape](https://classroom.anir0y.in/post/thm-room-n8ncve2026119408/): TryHackMe n8n CVE-2026-119408 walkthrough: a hidden, retired node still runs, escapes the vm2 sandbox and leaks the encryption key. Test it, then patch.
 - [TryHackMe Masterminds: Emotet, RedLine and Phorpiex in Brim](https://classroom.anir0y.in/post/thm-room-mastermindsxlq/): TryHackMe Masterminds walkthrough: use Brim, Zeek logs and Suricata alerts to trace Emotet, RedLine Stealer and Phorpiex through three packet captures.
 - [TryHackMe h4cked: FTP PCAP Forensics to Reverse Shell Root](https://classroom.anir0y.in/post/thm-room-h4cked/): TryHackMe h4cked walkthrough: read the FTP brute force and reverse shell in a PCAP with Wireshark, then replay the attack with Hydra and a web shell to root.
 - [TryHackMe Crack The Hash Level 2: John Rules for Nine Hashes](https://classroom.anir0y.in/post/thm-room-crackthehashlevel2/): TryHackMe Crack The Hash Level 2 walkthrough: identify hashes with haiti, then crack nine passwords using John the Ripper rules, masks and custom wordlists.
