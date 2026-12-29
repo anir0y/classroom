@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe Smag Grotto: PCAP Creds to a Cron apt-get Root](https://classroom.anir0y.in/post/thm-room-smaggrotto/): TryHackMe Smag Grotto walkthrough: pull login creds from a PCAP, land a blind web shell on the dev vhost, then abuse a world-writable cron and sudo apt-get to root.
 - [TryHackMe n8n CVE-2026-119408: Hidden Node Sandbox Escape](https://classroom.anir0y.in/post/thm-room-n8ncve2026119408/): TryHackMe n8n CVE-2026-119408 walkthrough: a hidden, retired node still runs, escapes the vm2 sandbox and leaks the encryption key. Test it, then patch.
 - [TryHackMe Masterminds: Emotet, RedLine and Phorpiex in Brim](https://classroom.anir0y.in/post/thm-room-mastermindsxlq/): TryHackMe Masterminds walkthrough: use Brim, Zeek logs and Suricata alerts to trace Emotet, RedLine Stealer and Phorpiex through three packet captures.
 - [TryHackMe h4cked: FTP PCAP Forensics to Reverse Shell Root](https://classroom.anir0y.in/post/thm-room-h4cked/): TryHackMe h4cked walkthrough: read the FTP brute force and reverse shell in a PCAP with Wireshark, then replay the attack with Hydra and a web shell to root.
