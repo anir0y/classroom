@@ -24,6 +24,7 @@ DIM = (122, 122, 122)
 ACCENTS = {
     "orange": (245, 158, 11),
     "teal": (13, 190, 175),
+    "purple": (168, 115, 247),
 }
 
 HELV = "/System/Library/Fonts/Helvetica.ttc"
