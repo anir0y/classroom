@@ -69,7 +69,7 @@ This task comes with two photos, a plate of brunch and the view out of the cafe 
 
 ![The view from a cafe window looking across the street at a corner shop signed The Edinburgh Woollen Mill](/img/thm-searchlight/04-coffee.jpg)
 
-Across the road is a branch of The Edinburgh Woollen Mill on a corner. A reverse image search of the window view lands it in **Blairgowrie, Scotland, on Allan Street**, so the city is **`sl{Blairgowrie}`** and the street is **`sl{Allan Street}`**. The cafe opposite that Edinburgh Woollen Mill is The Wee Coffee Shop at 1 Allan Street, a small family run place. From its own listings: the email is **`sl{theweecoffeeshop@aol.com}`** and the owners' surname is **`sl{Cochrane}`**. The phone is where the answer mask earns its keep. The number is 07878 839128, but the mask wants a seven then six grouping, which only fits the international form, so the accepted answer is **`sl{+447878 839128}`**.
+Across the road is a branch of The Edinburgh Woollen Mill on a corner. A reverse image search of the window view lands it in **Blairgowrie, Scotland, on Allan Street**, so the city is **`sl{Blairgowrie}`** and the street is **`sl{Allan Street}`**. The cafe opposite that Edinburgh Woollen Mill is The Wee Coffee Shop at 1 Allan Street, a small family run place. From its own listings: the email is **sl{theweecoffeeshop@aol<wbr>.com}** and the owners' surname is **`sl{Cochrane}`**. The phone is where the answer mask earns its keep. The number is 07878 839128, but the mask wants a seven then six grouping, which only fits the international form, so the accepted answer is **`sl{+447878 839128}`**.
 
 {{< ad >}}
 
