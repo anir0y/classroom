@@ -6,8 +6,15 @@
     <description>Recent content in Posts on Classroom</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:33:00 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:09:00 +0530</lastBuildDate>
     <atom:link href="https://classroom.anir0y.in/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TryHackMe JVM Reverse Engineering: Bytecode and String Deobfuscation</title>
+      <link>https://classroom.anir0y.in/post/thm-room-jvmreverseengineering/</link>
+      <pubDate>Fri, 01 Jan 2027 01:09:00 +0530</pubDate>
+      <guid>https://classroom.anir0y.in/post/thm-room-jvmreverseengineering/</guid>
+      <description>Solve the TryHackMe JVM Reverse Engineering room: read Java bytecode with javap, reverse four crackmes, and beat a stack-trace-keyed string deobfuscation routine.</description>
+    </item>
     <item>
       <title>TryHackMe The Interview: Recover a Quarantined Payload and Reverse It</title>
       <link>https://classroom.anir0y.in/post/thm-room-theinterview/</link>

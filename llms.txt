@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe JVM Reverse Engineering: Bytecode and String Deobfuscation](https://classroom.anir0y.in/post/thm-room-jvmreverseengineering/): Solve the TryHackMe JVM Reverse Engineering room: read Java bytecode with javap, reverse four crackmes, and beat a stack-trace-keyed string deobfuscation routine.
 - [TryHackMe The Interview: Recover a Quarantined Payload and Reverse It](https://classroom.anir0y.in/post/thm-room-theinterview/): The Interview TryHackMe: mount a Windows disk image, recover the quarantined .NET payload from Defender, reverse it in dnSpy, and decrypt the stolen report.
 - [TryHackMe Searchlight IMINT: Geolocating Images and a Video](https://classroom.anir0y.in/post/thm-room-searchlightosint/): Searchlight IMINT TryHackMe walkthrough: geolocate nine images and a video with reverse image search and Google dorking, from Carnaby Street to Singapore.
 - [TryHackMe Team: LFI Key Disclosure to a Writable Cron Root](https://classroom.anir0y.in/post/thm-room-team/): Team TryHackMe boot2root: a dev subdomain LFI leaks an SSH key hidden in sshd_config, a sudo command injection pivots users, then a writable cron script gives root.
