@@ -6,6 +6,7 @@ CTF walkthroughs, malware analysis, penetration testing, and security research b
 
 ## Posts
 
+- [TryHackMe JPGChat: Command Injection to PYTHONPATH Root](https://classroom.anir0y.in/post/thm-room-jpgchat/): A TryHackMe JPGChat walkthrough: exploit a command injection in the JPChat Python service to land a shell as wes, then hijack PYTHONPATH to escalate to root.
 - [TryHackMe JVM Reverse Engineering: Bytecode and String Deobfuscation](https://classroom.anir0y.in/post/thm-room-jvmreverseengineering/): Solve the TryHackMe JVM Reverse Engineering room: read Java bytecode with javap, reverse four crackmes, and beat a stack-trace-keyed string deobfuscation routine.
 - [TryHackMe The Interview: Recover a Quarantined Payload and Reverse It](https://classroom.anir0y.in/post/thm-room-theinterview/): The Interview TryHackMe: mount a Windows disk image, recover the quarantined .NET payload from Defender, reverse it in dnSpy, and decrypt the stolen report.
 - [TryHackMe Searchlight IMINT: Geolocating Images and a Video](https://classroom.anir0y.in/post/thm-room-searchlightosint/): Searchlight IMINT TryHackMe walkthrough: geolocate nine images and a video with reverse image search and Google dorking, from Carnaby Street to Singapore.
